@@ -31,7 +31,7 @@ I build **full systems, not demos**: from the collectors and message queues at t
 
 **[Get the free agent kit →](https://liquilens.in/agents/)**: keyless MCP connections for Hermes, OpenClaw, Claude, Codex, Cursor and VS Code, with Python recipes and a manual n8n funding workflow. No account or payment is needed for the public research endpoints.
 
-Start with a funding brief, crypto exit-cost context or bank evidence review. Responses retain source dates and data-quality limits. **[Client setup and verified versions](https://liquilens.in/agents/clients.md)** · **[Browse API docs](https://api.liquilens.in/docs)**
+Start with a funding brief, crypto exit-cost context or bank evidence review. Responses retain source dates and data-quality limits. **[Client setup and verified versions](https://liquilens.in/agents/clients.md)** · **[Browse API docs](https://liquilens.in/developers/)**
 
 [![Nine lines on one clock, year by year: stress in world markets, what India pays to borrow, gold, one district's rain and night lights, and one co-operative bank's loans, late repayments and bad loans](https://liquilens.in/sample/instrument.svg)](https://liquilens.in/sample/)
 
