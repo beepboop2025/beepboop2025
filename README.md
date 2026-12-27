@@ -45,28 +45,21 @@ One co-operative bank in Satara, Maharashtra, under everything that reaches it. 
 | ★ | **[Seiche](https://seiche.info)** · [source ↗](https://github.com/beepboop2025/seiche) | Free, open research on dollar funding and money markets |
 | ★ | **[LiquiLens Undertow](https://liquilens-undertow.com)** · [MCP ↗](https://github.com/beepboop2025/undertow-mcp) | Market liquidity and exit-cost research |
 | ★ | **[Palimpsest](https://palimpsest.info)** · [source ↗](https://github.com/beepboop2025/palimpsest) · [sponsor ↗](https://github.com/sponsors/beepboop2025) | Open-source public evidence workbench for sealed censorship measurements and reproducible AI evaluations, with downloadable datasets and verification tools for researchers, journalists and the public |
-| ★ | **[operatoros](https://github.com/beepboop2025/operatoros)** | Cross-border tax platform for NRIs: Residency, DTAA, §195, FTC, Customs &amp; a live World Tax Radar. FastAPI + React, ~160 tests, CA-backed engines that refuse to guess |
-| ★ | **[provenra](https://github.com/beepboop2025/provenra)** | Pharma supply-chain command center: India-first serialization, cold-chain, NSQ watch &amp; recall tracking, with an award-grade WebGL landing (Next.js 16) |
-| ◆ | **[DragonScope](https://github.com/beepboop2025/DragonScope)** · [live ↗](https://dragonscope.vercel.app) | Bloomberg-style terminal: 45+ panels, ML signals, in-browser SQL, real-time WebSocket feeds, correlation engine |
+| ★ | **operatoros** (private) | Cross-border tax platform for NRIs: Residency, DTAA, §195, FTC, Customs &amp; a live World Tax Radar. FastAPI + React, ~160 tests, CA-backed engines that refuse to guess |
+| ★ | **provenra** (private) | Pharma supply-chain command center: India-first serialization, cold-chain, NSQ watch &amp; recall tracking, with an award-grade WebGL landing (Next.js 16) |
+| ◆ | **DragonScope** (private) · [live ↗](https://dragonscope.vercel.app) | Bloomberg-style terminal: 45+ panels, ML signals, in-browser SQL, real-time WebSocket feeds, correlation engine |
 | ◆ | **[groundcheck](https://github.com/beepboop2025/groundcheck)** · [live ↗](https://groundcheck.seiche.info) | The grounding check agents run before they answer: an MCP server that verifies a claim against live sources and returns a verdict + citations |
-| ◆ | **[pdf-suite-mcp](https://github.com/beepboop2025/pdf-suite-mcp)** | MCP server with 37 tools for reading, creating, merging, watermarking, redacting &amp; filling PDFs |
-| ◆ | **[snapmock](https://github.com/beepboop2025/snapmock)** · [live ↗](https://snapmock-orpin.vercel.app) | Turn screenshots into beautiful mockups in seconds: free, private, no sign-up |
+| ◆ | **pdf-suite-mcp** (private) | MCP server with 37 tools for reading, creating, merging, watermarking, redacting &amp; filling PDFs |
+| ◆ | **snapmock** (private) · [live ↗](https://snapmock-orpin.vercel.app) | Turn screenshots into beautiful mockups in seconds: free, private, no sign-up |
 | ◆ | **[drug-price-observatory](https://github.com/beepboop2025/drug-price-observatory)** | Public-good explorer making UNODC/INCB drug-trade data legible: street prices, precursor flows, corridors |
 
 ## ▸ The work clusters
 
-**🛰 Intelligence &amp; OSINT**: [palimpsest](https://github.com/beepboop2025/palimpsest) · [economic-intelligence-agent](https://github.com/beepboop2025/economic-intelligence-agent) · [econscraper](https://github.com/beepboop2025/econscraper) · [drug-price-observatory](https://github.com/beepboop2025/drug-price-observatory)
+**🛰 Intelligence &amp; OSINT**: [palimpsest](https://github.com/beepboop2025/palimpsest) · economic-intelligence-agent (private) · econscraper (private) · [drug-price-observatory](https://github.com/beepboop2025/drug-price-observatory)
 
-**🤖 AI tooling &amp; MCP**: [groundcheck](https://github.com/beepboop2025/groundcheck) · [pdf-suite-mcp](https://github.com/beepboop2025/pdf-suite-mcp) · [ai-analytics](https://github.com/beepboop2025/ai-analytics) · [medprep-ai](https://github.com/beepboop2025/medprep-ai)
+**🤖 AI tooling &amp; MCP**: [groundcheck](https://github.com/beepboop2025/groundcheck) · pdf-suite-mcp (private) · ai-analytics (private) · medprep-ai (private)
 
-**📈 Fintech &amp; data**: [LiquiLens](https://liquilens.in) · [Seiche](https://seiche.info) · [LiquiLens Undertow](https://liquilens-undertow.com) · [operatoros](https://github.com/beepboop2025/operatoros) · [DragonScope](https://github.com/beepboop2025/DragonScope) · [provenra](https://github.com/beepboop2025/provenra) · [ReadyState](https://github.com/beepboop2025/ReadyState) · [chainguard](https://github.com/beepboop2025/chainguard) · [umbra-xmr-bridge](https://github.com/beepboop2025/umbra-xmr-bridge)
-
-## ▸ Signals
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=beepboop2025&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0a0a0a&title_color=A1ECFF&text_color=C7C7C7&icon_color=FFAB98&hide_title=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=beepboop2025&layout=compact&langs_count=8&hide_border=true&bg_color=0a0a0a&title_color=A1ECFF&text_color=C7C7C7" alt="top languages" />
-</div>
+**📈 Fintech &amp; data**: [LiquiLens](https://liquilens.in) · [Seiche](https://seiche.info) · [LiquiLens Undertow](https://liquilens-undertow.com) · operatoros (private) · DragonScope (private) · provenra (private) · ReadyState (private) · chainguard (private) · umbra-xmr-bridge (private)
 
 ## ▸ Doctrine
 
