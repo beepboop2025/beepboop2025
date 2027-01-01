@@ -27,6 +27,10 @@
 
 I build **full systems, not demos**: from the collectors and message queues at the bottom to the dashboards and agents at the top. My work clusters around three obsessions: making opaque real-world data **legible**, giving AI agents **tools they can trust**, and **financial infrastructure** that holds up. Python &amp; TypeScript · FastAPI &amp; Next.js · Kafka &amp; Postgres.
 
+## ▸ Data analytics for small and mid-size financial institutions
+
+**[Pick your kind of institution →](https://liquilens.in/institutions/)**: co-operative bank, NBFC or microfinance lender, small finance bank, broker, small fund, or a community bank outside India. Three questions each, what answers them today, and what it costs. Three products stand behind it: [LiquiLens](https://liquilens.in) on banks and lenders, [Seiche](https://seiche.info) on what money costs, [Undertow](https://liquilens-undertow.com) on what selling would cost.
+
 ## ▸ Free financial research for your agent
 
 **[Get the free agent kit →](https://liquilens.in/agents/)**: keyless MCP connections for Hermes, OpenClaw, Claude, Codex, Cursor and VS Code, with Python recipes and a manual n8n funding workflow. No account or payment is needed for the public research endpoints.
