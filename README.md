@@ -37,6 +37,12 @@ Start with a funding brief, crypto exit-cost context or bank evidence review. Re
 
 One co-operative bank in Satara, Maharashtra, under everything that reaches it. [Move through the years](https://liquilens.in/sample/).
 
+## ▸ Data files, ready to open
+
+**[Five tables as Excel and CSV →](https://liquilens.in/datasets/#buy)**: [every US Treasury auction since 1979](https://liquilens.in/datasets/us-treasury-auctions/) with who bought, [every US bank failure since 1934](https://liquilens.in/datasets/us-bank-failures/) with what the banks had filed, [the trading firms behind US ETFs](https://liquilens.in/datasets/us-etf-dependence/), [Indian banks' yearly accounts since 2014](https://liquilens.in/datasets/india-bank-accounts/) and [card payments in India by bank and month](https://liquilens.in/datasets/india-card-payments/). Twelve rows of each are free to read. You pay once, without a subscription.
+
+One finding from them, free: [more than half of the US banks that failed since 2000 still looked healthy two to three years before](https://liquilens.in/us/failed-banks/).
+
 ## ▸ Selected work
 
 | | project | what it is |
